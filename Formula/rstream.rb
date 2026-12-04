@@ -1,24 +1,24 @@
 class Rstream < Formula
   desc "Secure outbound-only tunnels for private service connectivity"
   homepage "https://rstream.io"
-  version "1.38.1"
+  version "1.38.2"
   license "Apache-2.0"
   on_macos do
     if Hardware::CPU.intel?
-      url "https://rstream.io/api/packages/cmwsa05sz001607lavhtxep7d/download"
-      sha256 "59c25d74bd82a1e0520d100b74faf63df5e8f669a09ff1f520adac6d40a9d07e"
+      url "https://rstream.io/api/packages/cmx9dloc2000f08l0gsz8t6jz/download"
+      sha256 "54c81c364982d12e136d7166c8f5ab6bceba393237ad40465b509765afca502e"
     else
-      url "https://rstream.io/api/packages/cmwsa0287001507lahfbvdtv6/download"
-      sha256 "41c20d1d9cbbd8a90a041f941356c580a0fc156d584ad893ad8cf3619a5da3f0"
+      url "https://rstream.io/api/packages/cmx9dlius000e08l01wj3h2uo/download"
+      sha256 "3bbf18171d690e6f815d25e1fd76f2f01facd3ac1b5624960b0aa4962eb17d7f"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
-      url "https://rstream.io/api/packages/cmws9zdcm000z07laowd50cmi/download"
-      sha256 "0b72de37d806f561ffda5001e502ed008816ad99b706c9cdeeb5094c8f830d55"
+      url "https://rstream.io/api/packages/cmx9dknio000808l017vxg7g7/download"
+      sha256 "a063859c76288939353084155153ffa868b8b5096568f7bb3bad96c3e19de316"
     else
-      url "https://rstream.io/api/packages/cmws9y1on000n07latg44gjx8/download"
-      sha256 "6812cd1b1469509782fbca95f60fc8268f9308ae24e0caea938779f2344106aa"
+      url "https://rstream.io/api/packages/cmx9dixkx000308jedo16ekn4/download"
+      sha256 "36d8605920608ade644ce6734ed8c338f68c624719e76a540d4dc81f7771526a"
     end
   end
   def install
